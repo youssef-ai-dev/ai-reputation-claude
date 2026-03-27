@@ -493,18 +493,18 @@ def build_cover_page(data, styles):
     # We'll use a custom canvas drawing for the cover, but add spacers
     # to position content since we can't draw directly from flowables.
     # The actual cover drawing is done in the page template callback.
-    elements.append(Spacer(1, 2.5 * inch))
+    elements.append(Spacer(1, 1.8 * inch))
 
     elements.append(Paragraph("REPUTATION ANALYSIS REPORT", styles["CoverTitle"]))
-    elements.append(Spacer(1, 16))
+    elements.append(Spacer(1, 40))
 
     business = safe_get(data, "business_name", "Business")
     elements.append(Paragraph(business, styles["CoverSubtitle"]))
-    elements.append(Spacer(1, 10))
+    elements.append(Spacer(1, 30))
 
     report_date = safe_get(data, "report_date", datetime.now().strftime("%B %d, %Y"))
     elements.append(Paragraph(report_date, styles["CoverSubtitle"]))
-    elements.append(Spacer(1, 60))
+    elements.append(Spacer(1, 80))
 
     # Score display placeholder text — the gauge is drawn via canvas
     score = safe_get(data, "reputation_score", 0)
@@ -515,13 +515,13 @@ def build_cover_page(data, styles):
         textColor=ACCENT_LIGHT,
         alignment=TA_CENTER,
     )))
-    elements.append(Spacer(1, 8))
+    elements.append(Spacer(1, 20))
     elements.append(Paragraph(
         f'<font size="48" color="{score_color(score).hexval()}">{int(score)}</font>'
         f'<font size="18" color="#7b8cde"> / 100</font>',
         ParagraphStyle(name="CoverScoreNum", alignment=TA_CENTER, fontSize=48),
     ))
-    elements.append(Spacer(1, 8))
+    elements.append(Spacer(1, 20))
     elements.append(Paragraph(
         score_label(score),
         ParagraphStyle(

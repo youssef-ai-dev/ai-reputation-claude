@@ -53,26 +53,26 @@ chmod +x install.sh
 | Command | What It Does |
 |---------|-------------|
 | `/reputation <business>` | **Flagship** — Full reputation audit with 5 parallel agents. Returns a Reputation Score (0-100), sentiment breakdown, competitor benchmarking, and prioritized action plan. |
-| `/reputation reviews <business>` | Deep review analysis across Google, Yelp, Trustpilot, BBB, and other platforms. Categorizes themes and patterns. |
-| `/reputation sentiment <business>` | Sentiment scoring with emotional breakdown — trust, frustration, satisfaction, loyalty. Tracks trends over time. |
+| `/reputation reviews <business>` | Review analysis across Google, Yelp, Trustpilot, BBB, and other platforms. Categorizes themes and patterns. |
+| `/reputation sentiment <business>` | Deep sentiment analysis with emotional breakdown — trust, frustration, satisfaction, loyalty. |
+| `/reputation trends <business>` | Reputation trajectory analysis — tracks rating changes, review volume, and sentiment shifts over time. |
 | `/reputation competitors <business>` | Benchmarks reputation against top 3-5 competitors. Compares ratings, review volume, sentiment, and response rates. |
-| `/reputation response <business>` | Analyzes current response patterns and generates an optimal response strategy framework. |
-| `/reputation recommendations <business>` | Synthesizes all data into a prioritized action plan — quick wins, 30-day goals, and 90-day strategy. |
+| `/reputation quick <business>` | 60-second reputation scorecard — fast overview of brand health and key metrics. |
 
 ### Review Management
 | Command | What It Does |
 |---------|-------------|
-| `/reputation respond <review>` | Generates a professional, empathetic response to a specific customer review. |
-| `/reputation templates <type>` | Library of review response templates — positive, negative, neutral, complaint resolution, and thank-you responses. |
+| `/reputation respond <business>` | Generate professional, empathetic review responses for customer reviews. |
 | `/reputation crisis <situation>` | Crisis response playbook generator — viral complaints, PR incidents, review bombing, and social media blowups. |
-| `/reputation monitor <business>` | Monitoring checklist and alert setup guide for ongoing reputation tracking across all platforms. |
+| `/reputation recover <review>` | Review recovery strategy — turn negative reviews into positive outcomes. |
+| `/reputation request <business>` | Review request campaigns — generate templates and strategies to solicit more reviews. |
 
-### Reporting & Analysis
+### Monitoring & Online Presence
 | Command | What It Does |
 |---------|-------------|
-| `/reputation trends <business>` | Review trend analysis — tracks rating changes, review volume, and sentiment shifts over time. |
-| `/reputation platforms <business>` | Platform-by-platform breakdown — where the business is strongest and weakest. |
-| `/reputation keywords <business>` | Keyword and theme extraction from reviews — what customers mention most. |
+| `/reputation alerts <business>` | Monitoring setup guide — alert configuration for ongoing reputation tracking across all platforms. |
+| `/reputation social <business>` | Social media reputation scan — analyze brand presence and sentiment across social platforms. |
+| `/reputation seo <business>` | Reputation SEO strategy — optimize search results to highlight positive brand content. |
 | `/reputation report-pdf` | Professional PDF reputation report with score gauges, sentiment charts, and prioritized actions. |
 
 ---
@@ -100,11 +100,11 @@ The most powerful command. Run it on any business and get:
 
 | Agent | Role | Weight |
 |-------|------|--------|
-| Review Analyst | Collects and analyzes reviews across all platforms | 25% |
-| Sentiment Scorer | Calculates sentiment scores and emotional drivers | 20% |
-| Competitor Benchmarker | Compares reputation against top competitors | 20% |
-| Response Strategist | Generates optimal response strategies | 15% |
-| Action Recommender | Produces prioritized improvement plan | 20% |
+| reputation-reviews | Collects and analyzes reviews across all platforms | 25% |
+| reputation-sentiment | Calculates sentiment scores and emotional drivers | 20% |
+| reputation-competitors | Compares reputation against top competitors | 20% |
+| reputation-response | Generates optimal response strategies | 15% |
+| reputation-recommendations | Produces prioritized improvement plan | 20% |
 
 Results are aggregated into a unified report with a single Reputation Score.
 
@@ -115,18 +115,18 @@ Results are aggregated into a unified report with a single Reputation Score.
 | Command | Description |
 |---------|-------------|
 | `/reputation <business>` | Full reputation audit (5 parallel agents) |
-| `/reputation reviews <business>` | Deep review analysis across platforms |
-| `/reputation sentiment <business>` | Sentiment scoring with trend analysis |
-| `/reputation competitors <business>` | Competitor reputation benchmarking |
-| `/reputation response <business>` | Review response strategy generator |
-| `/reputation recommendations <business>` | Prioritized action plan |
-| `/reputation respond <review>` | Reply to a specific review |
-| `/reputation templates <type>` | Response templates library |
+| `/reputation reviews <business>` | Review analysis across platforms |
+| `/reputation sentiment <business>` | Deep sentiment analysis |
+| `/reputation trends <business>` | Reputation trajectory analysis |
+| `/reputation competitors <business>` | Competitor benchmarking |
+| `/reputation respond <business>` | Generate review responses |
 | `/reputation crisis <situation>` | Crisis response playbook |
-| `/reputation monitor <business>` | Monitoring & alert setup |
-| `/reputation trends <business>` | Review trend analysis |
-| `/reputation platforms <business>` | Platform-by-platform breakdown |
-| `/reputation keywords <business>` | Keyword & theme extraction |
+| `/reputation recover <review>` | Review recovery strategy |
+| `/reputation request <business>` | Review request campaigns |
+| `/reputation alerts <business>` | Monitoring setup guide |
+| `/reputation social <business>` | Social media reputation scan |
+| `/reputation seo <business>` | Reputation SEO strategy |
+| `/reputation quick <business>` | 60-second scorecard |
 | `/reputation report-pdf` | Professional PDF report |
 
 ---
@@ -167,18 +167,18 @@ ai-reputation-claude/
 │   └── SKILL.md                         # Main orchestrator (command router)
 ├── skills/
 │   ├── reputation-audit/SKILL.md        # Full reputation audit (5 agents)
-│   ├── reputation-reviews/SKILL.md      # Deep review analysis
-│   ├── reputation-sentiment/SKILL.md    # Sentiment scoring
+│   ├── reputation-reviews/SKILL.md      # Review analysis across platforms
+│   ├── reputation-sentiment/SKILL.md    # Deep sentiment analysis
+│   ├── reputation-trends/SKILL.md       # Reputation trajectory analysis
 │   ├── reputation-competitors/SKILL.md  # Competitor benchmarking
-│   ├── reputation-response/SKILL.md     # Response strategy generator
-│   ├── reputation-recommendations/SKILL.md # Action plan generator
-│   ├── reputation-respond/SKILL.md      # Single review response
-│   ├── reputation-templates/SKILL.md    # Response templates library
-│   ├── reputation-crisis/SKILL.md       # Crisis playbook generator
-│   ├── reputation-monitor/SKILL.md      # Monitoring setup guide
-│   ├── reputation-trends/SKILL.md       # Trend analysis
-│   ├── reputation-platforms/SKILL.md    # Platform breakdown
-│   ├── reputation-keywords/SKILL.md     # Keyword extraction
+│   ├── reputation-respond/SKILL.md      # Generate review responses
+│   ├── reputation-crisis/SKILL.md       # Crisis response playbook
+│   ├── reputation-recover/SKILL.md      # Review recovery strategy
+│   ├── reputation-request/SKILL.md      # Review request campaigns
+│   ├── reputation-alerts/SKILL.md       # Monitoring setup guide
+│   ├── reputation-social/SKILL.md       # Social media reputation scan
+│   ├── reputation-seo/SKILL.md          # Reputation SEO strategy
+│   ├── reputation-quick/SKILL.md        # 60-second scorecard
 │   └── reputation-report-pdf/SKILL.md   # PDF report generator
 ├── agents/
 │   ├── reputation-reviews.md            # Review analysis agent

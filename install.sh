@@ -98,16 +98,16 @@ SKILLS=(
     reputation-audit
     reputation-reviews
     reputation-sentiment
-    reputation-competitors
-    reputation-response
-    reputation-recommendations
-    reputation-respond
-    reputation-templates
-    reputation-crisis
-    reputation-monitor
     reputation-trends
-    reputation-platforms
-    reputation-keywords
+    reputation-competitors
+    reputation-respond
+    reputation-crisis
+    reputation-recover
+    reputation-request
+    reputation-alerts
+    reputation-social
+    reputation-seo
+    reputation-quick
     reputation-report-pdf
 )
 
@@ -135,6 +135,8 @@ AGENTS=(
     reputation-response
     reputation-recommendations
 )
+# Note: actual agent files are reputation-reviews.md, reputation-sentiment.md,
+# reputation-competitors.md, reputation-response.md, reputation-recommendations.md
 
 for agent in "${AGENTS[@]}"; do
     if [ -f "$SOURCE_DIR/agents/$agent.md" ]; then
@@ -206,18 +208,18 @@ echo ""
 echo -e "${BLUE}Command Reference:${NC}"
 echo ""
 echo -e "  ${CYAN}/reputation <business>${NC}            Full reputation audit (5 agents)"
-echo -e "  ${CYAN}/reputation reviews <business>${NC}    Deep review analysis"
-echo -e "  ${CYAN}/reputation sentiment <business>${NC}  Sentiment scoring"
-echo -e "  ${CYAN}/reputation competitors <biz>${NC}     Competitor benchmarking"
-echo -e "  ${CYAN}/reputation response <business>${NC}   Response strategy generator"
-echo -e "  ${CYAN}/reputation recommendations <biz>${NC} Prioritized action plan"
-echo -e "  ${CYAN}/reputation respond <review>${NC}      Reply to a specific review"
-echo -e "  ${CYAN}/reputation templates <type>${NC}      Response templates library"
+echo -e "  ${CYAN}/reputation reviews <business>${NC}    Review analysis across platforms"
+echo -e "  ${CYAN}/reputation sentiment <business>${NC}  Deep sentiment analysis"
+echo -e "  ${CYAN}/reputation trends <business>${NC}     Reputation trajectory analysis"
+echo -e "  ${CYAN}/reputation competitors <business>${NC} Competitor benchmarking"
+echo -e "  ${CYAN}/reputation respond <business>${NC}    Generate review responses"
 echo -e "  ${CYAN}/reputation crisis <situation>${NC}    Crisis response playbook"
-echo -e "  ${CYAN}/reputation monitor <business>${NC}    Monitoring & alert setup"
-echo -e "  ${CYAN}/reputation trends <business>${NC}     Review trend analysis"
-echo -e "  ${CYAN}/reputation platforms <business>${NC}  Platform-by-platform breakdown"
-echo -e "  ${CYAN}/reputation keywords <business>${NC}   Keyword & theme extraction"
+echo -e "  ${CYAN}/reputation recover <review>${NC}      Review recovery strategy"
+echo -e "  ${CYAN}/reputation request <business>${NC}    Review request campaigns"
+echo -e "  ${CYAN}/reputation alerts <business>${NC}     Monitoring setup guide"
+echo -e "  ${CYAN}/reputation social <business>${NC}     Social media reputation scan"
+echo -e "  ${CYAN}/reputation seo <business>${NC}        Reputation SEO strategy"
+echo -e "  ${CYAN}/reputation quick <business>${NC}      60-second scorecard"
 echo -e "  ${CYAN}/reputation report-pdf${NC}            Professional PDF report"
 echo ""
 echo -e "  ${YELLOW}Tip:${NC} Start with ${CYAN}/reputation <business name>${NC} for a full reputation audit!"

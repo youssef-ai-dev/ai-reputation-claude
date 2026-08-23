@@ -1,240 +1,141 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="AI Reputation Manager for Claude Code" width="900"/>
-</p>
+# ⭐ AI Reputation Manager
+
+> 🇪🇬 نسخة عربية مخصصة - محفوظة على حساب [youssef-ai-dev](https://github.com/youssef-ai-dev)
+> 🇺🇸 Originally forked from [zubair-trabzada/ai-reputation-claude](https://github.com/zubair-trabzada/ai-reputation-claude) by Zubair Trabzada
 
 <p align="center">
-  <strong>AI Reputation Manager for Claude Code.</strong> Analyze online reviews, score brand sentiment, benchmark against competitors,<br/>
-  generate review responses, create crisis playbooks, and produce PDF reputation reports — 14 skills, 5 parallel agents.
-</p>
-
-<p align="center">
-  Your online reputation is your most valuable asset. This tool audits it in 60 seconds.
+  <strong>إدارة السمعة على Google, Yelp, Trustpilot - تحليل، استجابة، crisis management</strong>
 </p>
 
 ---
 
-## Why This Matters
+## 📊 معلومات الأداة
 
-| Metric | Value |
-|--------|-------|
-| Consumers who read online reviews | 98% |
-| Revenue increase per 1-star improvement | 5–9% |
-| Businesses that never respond to reviews | 75% |
-| Customers lost from a single bad review | 22% |
-| Cost of professional reputation management | $1,000–$10,000/month |
-| Time to audit with this tool | Under 60 seconds |
+| المعلومة | القيمة |
+|---|---|
+| **عدد المهارات (Skills)** | 14 skill |
+| **عدد الـ Agents** | 5 parallel agent |
+| **سعر الـ Setup** | $500 - $1,500 |
+| **الـ Retainer الشهري** | $1,000 - $5,000/شهر |
+| **الـ License** | MIT |
+| **المؤلف الأصلي** | [Zubair Trabzada](https://github.com/zubair-trabzada/ai-reputation-claude) |
 
 ---
 
-## Quick Start
+## 🚀 طريقة التثبيت
+
+### المتطلبات:
+- ✅ [Claude Code CLI](https://docs.anthropic.com/en/docs/claude-code) مثبت ومُعد بـ Anthropic API key
+- ✅ Python 3.8+
+- ✅ `reportlab` package (للـ PDF reports): `pip3 install reportlab`
+
+### التثبيت بأمر واحد:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/zubair-trabzada/ai-reputation-claude/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/youssef-ai-dev/ai-reputation-claude/main/install.sh | bash
 ```
 
-That's it. One command installs all 14 skills, 5 agents, and the PDF generation scripts.
-
----
-
-## Manual Install
+### التثبيت اليدوي:
 
 ```bash
-git clone https://github.com/zubair-trabzada/ai-reputation-claude.git
+git clone https://github.com/youssef-ai-dev/ai-reputation-claude.git
 cd ai-reputation-claude
-chmod +x install.sh
 ./install.sh
 ```
 
 ---
 
-## All 14 Commands
+## 💻 الأوامر المتاحة (14 skill)
 
-### Reputation Audit
-| Command | What It Does |
-|---------|-------------|
-| `/reputation <business>` | **Flagship** — Full reputation audit with 5 parallel agents. Returns a Reputation Score (0-100), sentiment breakdown, competitor benchmarking, and prioritized action plan. |
-| `/reputation reviews <business>` | Review analysis across Google, Yelp, Trustpilot, BBB, and other platforms. Categorizes themes and patterns. |
-| `/reputation sentiment <business>` | Deep sentiment analysis with emotional breakdown — trust, frustration, satisfaction, loyalty. |
-| `/reputation trends <business>` | Reputation trajectory analysis — tracks rating changes, review volume, and sentiment shifts over time. |
-| `/reputation competitors <business>` | Benchmarks reputation against top 3-5 competitors. Compares ratings, review volume, sentiment, and response rates. |
-| `/reputation quick <business>` | 60-second reputation scorecard — fast overview of brand health and key metrics. |
-
-### Review Management
-| Command | What It Does |
-|---------|-------------|
-| `/reputation respond <business>` | Generate professional, empathetic review responses for customer reviews. |
-| `/reputation crisis <situation>` | Crisis response playbook generator — viral complaints, PR incidents, review bombing, and social media blowups. |
-| `/reputation recover <review>` | Review recovery strategy — turn negative reviews into positive outcomes. |
-| `/reputation request <business>` | Review request campaigns — generate templates and strategies to solicit more reviews. |
-
-### Monitoring & Online Presence
-| Command | What It Does |
-|---------|-------------|
-| `/reputation alerts <business>` | Monitoring setup guide — alert configuration for ongoing reputation tracking across all platforms. |
-| `/reputation social <business>` | Social media reputation scan — analyze brand presence and sentiment across social platforms. |
-| `/reputation seo <business>` | Reputation SEO strategy — optimize search results to highlight positive brand content. |
-| `/reputation report-pdf` | Professional PDF reputation report with score gauges, sentiment charts, and prioritized actions. |
+| Command | الوظيفة |
+|---|---|
+| `/reputation <business>` | ⭐ audit كامل (5 agents) |
+| `/reputation reviews <business>` | 📝 تحليل reviews على كل المنصات |
+| `/reputation sentiment <business>` | 😊 sentiment analysis عميق |
+| `/reputation trends <business>` | 📈 مسار السمعة عبر الزمن |
+| `/reputation competitors <business>` | 🏃 benchmarking ضد منافسين |
+| `/reputation respond <business>` | ✍️ توليد responses احترافية |
+| `/reputation crisis <situation>` | 🚨 playbook لإدارة أزمات |
+| `/reputation recover <review>` | 🔄 تحويل negative لـ positive |
+| `/reputation request <business>` | 📨 حملات طلب reviews |
+| `/reputation alerts <business>` | 🔔 إعداد monitoring |
+| `/reputation social <business>` | 📱 مسح سمعتك على السوشيال |
+| `/reputation seo <business>` | 🔎 reputation SEO |
+| `/reputation quick <business>` | ⚡ scorecard في 60 ثانية |
+| `/reputation report-pdf` | 📄 تقرير PDF |
 
 ---
 
-## The Flagship: `/reputation <business>`
+## 🎯 حالات الاستخدام
 
-The most powerful command. Run it on any business and get:
-
-1. **Reputation Score** (0-100) with letter grade (A+ through F)
-2. **Review Analysis** — ratings and themes across all platforms
-3. **Sentiment Breakdown** — positive/negative/neutral ratios with emotional drivers
-4. **Competitor Benchmarking** — side-by-side comparison with top competitors
-5. **Response Assessment** — current response rate and quality evaluation
-6. **Action Plan** — quick wins, 30-day improvements, and 90-day strategy
-7. **Crisis Prevention** — proactive checklist to protect reputation
-8. **Next Steps** — actionable checklist with priorities
-
-### How It Works
-
-```
-/reputation Acme Corp
-```
-
-5 AI agents launch in parallel:
-
-| Agent | Role | Weight |
-|-------|------|--------|
-| reputation-reviews | Collects and analyzes reviews across all platforms | 25% |
-| reputation-sentiment | Calculates sentiment scores and emotional drivers | 20% |
-| reputation-competitors | Compares reputation against top competitors | 20% |
-| reputation-response | Generates optimal response strategies | 15% |
-| reputation-recommendations | Produces prioritized improvement plan | 20% |
-
-Results are aggregated into a unified report with a single Reputation Score.
+- وكالات بتقدّم reputation management
+- Local businesses (مطاعم، عيادات، إلخ)
+- E-commerce brands بتتابع product reviews
+- PR firms
 
 ---
 
-## Command Reference
+## 💰 التسعير المقترح للبيع
 
-| Command | Description |
-|---------|-------------|
-| `/reputation <business>` | Full reputation audit (5 parallel agents) |
-| `/reputation reviews <business>` | Review analysis across platforms |
-| `/reputation sentiment <business>` | Deep sentiment analysis |
-| `/reputation trends <business>` | Reputation trajectory analysis |
-| `/reputation competitors <business>` | Competitor benchmarking |
-| `/reputation respond <business>` | Generate review responses |
-| `/reputation crisis <situation>` | Crisis response playbook |
-| `/reputation recover <review>` | Review recovery strategy |
-| `/reputation request <business>` | Review request campaigns |
-| `/reputation alerts <business>` | Monitoring setup guide |
-| `/reputation social <business>` | Social media reputation scan |
-| `/reputation seo <business>` | Reputation SEO strategy |
-| `/reputation quick <business>` | 60-second scorecard |
-| `/reputation report-pdf` | Professional PDF report |
+| الخدمة | السعر |
+|---|---|
+| **Setup (لمرة واحدة)** | $500 - $1,500 |
+| **Retainer شهري** | $1,000 - $5,000/شهر |
+
+### نموذج الربح المقترح:
+1. **Lead Magnet**: اعرض `/quick audit` مجاني لجذب العملاء
+2. **Paid Audit**: بيع audit كامل بـ $200-$500
+3. **Implementation**: تقديم implementation service بـ $1,000-$5,000
+4. **Monthly Retainer**: متابعة شهرية بـ $500-$5,000
 
 ---
 
-## Use Cases
-
-### For Local Businesses
-- Audit your online reputation across Google, Yelp, and industry platforms
-- Identify what customers love and what needs fixing
-- Generate professional responses to every review
-- Benchmark against local competitors
-
-### For Agencies & Consultants
-- Offer reputation audits as a paid service ($500-$2,000 per audit)
-- Generate professional PDF reports for clients
-- Create ongoing monitoring and response retainers
-- Scale review management across multiple clients
-
-### For E-Commerce Brands
-- Track product review sentiment across marketplaces
-- Identify recurring product issues from review themes
-- Generate responses to negative product reviews
-- Monitor competitor product ratings
-
-### For AI Automation Agencies
-- Add reputation management to your service offering
-- Pair with the AI Marketing Suite and AI Sales Team
-- Deliver monthly reputation reports to clients
-- Build reputation monitoring dashboards
-
----
-
-## Project Structure
-
-```
-ai-reputation-claude/
-├── reputation/
-│   └── SKILL.md                         # Main orchestrator (command router)
-├── skills/
-│   ├── reputation-audit/SKILL.md        # Full reputation audit (5 agents)
-│   ├── reputation-reviews/SKILL.md      # Review analysis across platforms
-│   ├── reputation-sentiment/SKILL.md    # Deep sentiment analysis
-│   ├── reputation-trends/SKILL.md       # Reputation trajectory analysis
-│   ├── reputation-competitors/SKILL.md  # Competitor benchmarking
-│   ├── reputation-respond/SKILL.md      # Generate review responses
-│   ├── reputation-crisis/SKILL.md       # Crisis response playbook
-│   ├── reputation-recover/SKILL.md      # Review recovery strategy
-│   ├── reputation-request/SKILL.md      # Review request campaigns
-│   ├── reputation-alerts/SKILL.md       # Monitoring setup guide
-│   ├── reputation-social/SKILL.md       # Social media reputation scan
-│   ├── reputation-seo/SKILL.md          # Reputation SEO strategy
-│   ├── reputation-quick/SKILL.md        # 60-second scorecard
-│   └── reputation-report-pdf/SKILL.md   # PDF report generator
-├── agents/
-│   ├── reputation-reviews.md            # Review analysis agent
-│   ├── reputation-sentiment.md          # Sentiment scoring agent
-│   ├── reputation-competitors.md        # Competitor benchmarking agent
-│   ├── reputation-response.md           # Response strategy agent
-│   └── reputation-recommendations.md    # Action recommendations agent
-├── scripts/
-│   └── generate_reputation_pdf.py       # PDF generation (ReportLab)
-├── install.sh                           # One-line installer
-├── uninstall.sh                         # Clean uninstaller
-└── README.md
-```
-
----
-
-## Requirements
-
-- **Claude Code** (with an active Anthropic API key)
-- **Python 3.8+** (for PDF generation only)
-- **reportlab** — `pip3 install reportlab` (for PDF generation only)
-
----
-
-## Uninstall
+## 📝 أمثلة سريعة
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/zubair-trabzada/ai-reputation-claude/main/uninstall.sh | bash
-```
+# افتح Claude Code
+claude
 
-Or run locally:
-
-```bash
-./uninstall.sh
+# جرّب أول أمر
 ```
 
 ---
 
-## Disclaimer
+## 🤝 Attribution
 
-This tool is for educational and informational purposes only. Reputation analysis is based on publicly available data which may be incomplete or outdated. Always verify findings independently. This is **not** a substitute for professional reputation management services.
+هذا الـ repo هو **mirror** للأصل من [Zubair Trabzada](https://github.com/zubair-trabzada/ai-reputation-claude).
+
+- **المؤلف الأصلي**: [Zubair Trabzada](https://github.com/zubair-trabzada) 👑
+- **الـ License**: MIT (مسموح الاستخدام التجاري مع attribution)
+- **المجتمع الرسمي**: 
+  - مجاني: [AI Workshop Lite](https://www.skool.com/aiworkshop-lite)
+  - مدفوع: [AI Workshop](https://www.skool.com/aiworkshop)
 
 ---
 
-<p align="center">
-  <strong>Part of the Claude Code Skills Series</strong><br>
-  <a href="https://github.com/zubair-trabzada/ai-marketing-claude">AI Marketing Suite</a> ·
-  <a href="https://github.com/zubair-trabzada/ai-sales-team-claude">AI Sales Team</a> ·
-  <a href="https://github.com/zubair-trabzada/ai-legal-claude">AI Legal Assistant</a> ·
-  <strong>AI Reputation Manager</strong>
-</p>
+## ⚠️ إخلاء مسؤولية
 
-<p align="center">
-  <a href="https://www.skool.com/aiworkshop">Learn How to Sell Claude Code Services to Real Businesses</a>
-</p>
+هذه النسخة محفوظة كـ **mirror** لأغراض:
+- ✅ التعلم والتجريب
+- ✅ الحفاظ على الكود لو الأصل اتمسح
+- ✅ التعديل والتخصيص لاستخدامك الشخصي
 
-<p align="center">
-  <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"/></a>
-</p>
+**ممنوع** بيع الـ code نفسه - بيع **الخدمة** اللي بتقدّمها بالكود.
+
+---
+
+## 🔗 روابط مهمة
+
+- 🌐 [حسابي على GitHub](https://github.com/youssef-ai-dev)
+- 📚 [المزيد من مهارات Zubair](https://github.com/youssef-ai-dev?tab=repositories)
+- 💬 [الانضمام لمجتمع AI Workshop](https://www.skool.com/aiworkshop-lite)
+
+---
+
+<div align="center">
+
+**⭐ لو الـ repo عجبك، اعمل star**
+
+**🔄 للتحديثات، اعمل pull من الـ original repo**
+
+</div>
